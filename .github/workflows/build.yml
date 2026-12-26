@@ -1,4 +1,3 @@
-yaml
 name: Build APK
 on:
   push:
@@ -10,8 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip project if uploaded as a zip
-        run: if [ -f 2027-android.zip ]; then unzip -o 2027-android.zip; fi
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
